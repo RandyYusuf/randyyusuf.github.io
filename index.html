@@ -1,302 +1,1486 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" id="top">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="styles.css" />
-    <link rel="icon" href="./assets/icon.png" />
+    <title>Muhammad Yusuf Arandy — Application Developer</title>
+    <meta
+      name="description"
+      content="Application Developer in Jakarta building enterprise web systems, SQL Server backends, workflow automation, and API integrations with PHP and .NET/C#."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <meta property="og:title" content="Muhammad Yusuf Arandy — Application Developer" />
+    <meta
+      property="og:description"
+      content="Application Developer (PHP, .NET/C#, SQL Server) specializing in web automation, API integration, and enterprise web applications."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://randyyusuf.github.io/" />
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css?family=Montserrat"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
-    <link
-      href="https://fonts.googleapis.com/css?family=Raleway"
-      rel="stylesheet"
-    />
-    <link
-      href="https://fonts.googleapis.com/css?family=Open Sans"
-      rel="stylesheet"
-    />
-    <link
-      href="https://fonts.googleapis.com/css?family=Nunito"
-      rel="stylesheet"
-    />
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
-    <title>Muhammad Yusuf Arandy's Portofolio</title>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("theme");
+          var prefersDark =
+            window.matchMedia &&
+            window.matchMedia("(prefers-color-scheme: dark)").matches;
+          var theme = saved || (prefersDark ? "dark" : "light");
+          document.documentElement.setAttribute("data-theme", theme);
+        } catch (e) {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <nav>
-      <ul>
-        <li><a href="#bg">About Me</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#portofolio">Portofolio</a></li>
-        <div id="nav-contact">
-          <li><a href="#contact">CONTACT ME</a></li>
-        </div>
-      </ul>
-    </nav>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <section id="hero">
-      <img src="./assets/Polygon.svg" alt="" class="cover" />
-      <div class="left-hero">
-        <div class="name">
-          <p>Hi, I am</p>
-          <h1>
-            Muhammad<br />
-            Yusuf Arandy
-          </h1>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Muhammad Yusuf Arandy, back to top">
+          <span class="brand-mark" aria-hidden="true">R</span>
+          <span class="brand-name">M. Yusuf Arandy</span>
+        </a>
+
+        <nav class="site-nav" id="primary-nav" aria-label="Primary">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="#about">About</a></li>
+            <li><a class="nav-link" href="#experience">Experience</a></li>
+            <li><a class="nav-link" href="#work">Work</a></li>
+            <li><a class="nav-link" href="#skills">Skills</a></li>
+            <li><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            class="icon-btn"
+            id="theme-toggle"
+            aria-label="Switch to dark theme"
+            aria-pressed="false"
+          >
+            <svg
+              class="icon icon-sun"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2" />
+              <path d="M12 20v2" />
+              <path d="m4.93 4.93 1.41 1.41" />
+              <path d="m17.66 17.66 1.41 1.41" />
+              <path d="M2 12h2" />
+              <path d="M20 12h2" />
+              <path d="m6.34 17.66-1.41 1.41" />
+              <path d="m19.07 4.93-1.41 1.41" />
+            </svg>
+            <svg
+              class="icon icon-moon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            class="icon-btn menu-toggle"
+            id="menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="primary-nav"
+          >
+            <svg
+              class="icon icon-menu"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <line x1="4" y1="7" x2="20" y2="7" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="17" x2="20" y2="17" />
+            </svg>
+            <svg
+              class="icon icon-close"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
         </div>
-        <div class="contact-hero">
-          <a href="https://www.instagram.com/randy_yusuf_/" target="_blank">
-            <img
-              src="./assets/insta-hero.svg"
-              alt="insta-hero"
-              class="web-img" />
-            <img src="./assets/insta-footer.svg" alt="" class="mobile-img"
-          /></a>
-          <a href="https://github.com/RandyYusuf" target="_blank"
-            ><img
-              src="./assets/github-hero.svg"
-              alt="github-hero"
-              class="web-img" />
-            <img src="./assets/github-footer.svg" alt="" class="mobile-img"
-          /></a>
+      </div>
+      <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="container hero-layout">
+          <div class="hero-inner">
+            <p class="hero-eyebrow">
+              <span class="status-dot" aria-hidden="true"></span>
+              Jakarta, Indonesia · Application Developer
+            </p>
+
+            <h1 id="hero-heading" class="hero-title">Muhammad Yusuf Arandy</h1>
+
+            <p class="hero-role">
+              Application Developer (PHP, .NET/C#, SQL Server) — Web Automation &amp; API
+              Integration
+            </p>
+
+            <p class="hero-intro">
+              I build enterprise web applications, SQL Server backends, and workflow automation
+              for the insurance industry. My work covers bulk Excel-to-PDF pipelines, third-party
+              API integrations, responsive web interfaces, and server configuration.
+            </p>
+
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="#work">
+                View Selected Work
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+              </a>
+              <a class="btn btn-secondary" href="#contact">Contact Me</a>
+            </div>
+
+            <ul class="social-links" aria-label="Direct profile links">
+              <li>
+                <a
+                  class="social-link"
+                  href="https://github.com/RandyYusuf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg
+                    class="icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"
+                    />
+                    <path d="M9 18c-4.51 2-5-2-7-2" />
+                  </svg>
+                  GitHub
+                </a>
+              </li>
+              <li>
+                <a
+                  class="social-link"
+                  href="https://www.linkedin.com/in/muhammad-yusuf-arandy/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg
+                    class="icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+                    />
+                    <rect width="4" height="12" x="2" y="9" />
+                    <circle cx="4" cy="4" r="2" />
+                  </svg>
+                  LinkedIn
+                </a>
+              </li>
+              <li>
+                <a class="social-link" href="mailto:randyyusuf45@gmail.com">
+                  <svg
+                    class="icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <rect width="20" height="16" x="2" y="4" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                  randyyusuf45@gmail.com
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <aside class="blueprint-card" aria-label="System architecture preview">
+            <div class="blueprint-topbar">
+              <div class="blueprint-title-wrap">
+                <span class="blueprint-dot" aria-hidden="true"></span>
+                <span class="blueprint-title">System Architecture Preview</span>
+              </div>
+              <span class="blueprint-tag">Anonymized</span>
+            </div>
+
+            <div class="blueprint-tabs" role="tablist" aria-label="Core engineering pipelines">
+              <button
+                type="button"
+                class="bp-tab is-active"
+                id="bp-tab-renewal"
+                role="tab"
+                aria-selected="true"
+                aria-controls="bp-panel"
+                data-pipeline="renewal"
+              >
+                Bulk Renewal
+              </button>
+              <button
+                type="button"
+                class="bp-tab"
+                id="bp-tab-scheduler"
+                role="tab"
+                aria-selected="false"
+                aria-controls="bp-panel"
+                tabindex="-1"
+                data-pipeline="scheduler"
+              >
+                WA Scheduler
+              </button>
+              <button
+                type="button"
+                class="bp-tab"
+                id="bp-tab-geotagging"
+                role="tab"
+                aria-selected="false"
+                aria-controls="bp-panel"
+                tabindex="-1"
+                data-pipeline="geotagging"
+              >
+                Geotagging
+              </button>
+            </div>
+
+            <div
+              class="blueprint-panel"
+              id="bp-panel"
+              role="tabpanel"
+              aria-labelledby="bp-tab-renewal"
+            >
+              <ol class="bp-flow" id="bp-flow" aria-label="Pipeline stages">
+                <li class="bp-step">
+                  <span class="bp-step-index" aria-hidden="true">01</span>
+                  <div class="bp-step-body">
+                    <span class="bp-step-title">Excel Upload</span>
+                    <span class="bp-step-sub">Batch policy spreadsheet intake</span>
+                  </div>
+                </li>
+                <li class="bp-connector" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M12 4v14" />
+                    <path d="m7 13 5 5 5-5" />
+                  </svg>
+                </li>
+                <li class="bp-step">
+                  <span class="bp-step-index" aria-hidden="true">02</span>
+                  <div class="bp-step-body">
+                    <span class="bp-step-title">PHP Validation &amp; SQL Stored Proc</span>
+                    <span class="bp-step-sub">Row validation &amp; SQL Server execution</span>
+                  </div>
+                </li>
+                <li class="bp-connector" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M12 4v14" />
+                    <path d="m7 13 5 5 5-5" />
+                  </svg>
+                </li>
+                <li class="bp-step">
+                  <span class="bp-step-index" aria-hidden="true">03</span>
+                  <div class="bp-step-body">
+                    <span class="bp-step-title">In-Force Update + Auto PDF</span>
+                    <span class="bp-step-sub">Status update &amp; formatted renewal notices</span>
+                  </div>
+                </li>
+              </ol>
+
+              <p class="bp-note" id="bp-note">
+                Validates uploaded workbooks in PHP, updates policy status through SQL Server
+                stored procedures, and generates PDF renewal notices automatically.
+              </p>
+            </div>
+
+            <div class="blueprint-foot">
+              <button
+                type="button"
+                class="bp-inspect-btn"
+                id="bp-inspect-btn"
+                data-case-id="renewal"
+              >
+                Inspect full architecture
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+              </button>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="about" class="section" aria-labelledby="about-heading">
+        <div class="container">
+          <div class="section-header" data-reveal>
+            <span class="section-index" aria-hidden="true">01</span>
+            <h2 id="about-heading" class="section-title">About</h2>
+          </div>
+
+          <div class="about-grid" data-reveal>
+            <div class="about-copy">
+              <p>
+                I'm a Computer Science graduate from BINUS University (GPA 3.75/4.00) working as
+                an Application Developer in the insurance industry in Jakarta.
+              </p>
+              <p>
+                I build internal enterprise systems and customer-facing web applications from
+                database to browser. On a typical project, that covers SQL Server stored
+                procedures, third-party API integrations, Excel-to-PDF workflow automation,
+                responsive frontends, and PHP server configuration. I work directly with business
+                users from initial requirement alignment through UAT and production deployment.
+              </p>
+            </div>
+
+            <dl class="facts-card" aria-label="Quick profile facts">
+              <div class="fact-row">
+                <dt>Location</dt>
+                <dd>Jakarta, Indonesia</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Current Role</dt>
+                <dd>Application Development &amp; Services Junior Officer, BCAinsurance</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Core Stack</dt>
+                <dd>PHP (7.x–8.x), .NET / C#, SQL Server</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Education</dt>
+                <dd>S.Kom., Computer Science — BINUS University (3.75/4.00)</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section section-alt" aria-labelledby="experience-heading">
+        <div class="container">
+          <div class="section-header" data-reveal>
+            <span class="section-index" aria-hidden="true">02</span>
+            <h2 id="experience-heading" class="section-title">Experience</h2>
+          </div>
+
+          <ol class="timeline">
+            <li
+              class="timeline-item"
+              data-reveal
+              data-skills="php javascript sql html5 css3 restful-apis leaflet google-maps mekari-qontak microsoft-sql-server stored-procedures excel-data-processing automated-pdf-generation git bitbucket postman wampserver vs-code unit-testing jira teamwork"
+            >
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <article class="timeline-card spotlight-card">
+                <div class="timeline-top">
+                  <div>
+                    <h3 class="timeline-company">PT. Asuransi Umum BCA (BCAinsurance)</h3>
+                    <p class="timeline-role">
+                      Application Development &amp; Services Junior Officer
+                    </p>
+                  </div>
+                  <div class="timeline-meta">
+                    <span class="meta-date">Nov 2025 – Present</span>
+                    <span class="meta-location">Jakarta, Indonesia</span>
+                  </div>
+                </div>
+                <ul class="bullet-list">
+                  <li>
+                    Built Excel-upload automation pipelines for bulk policy renewals, in-force
+                    status updates, and automated PDF renewal notice generation.
+                  </li>
+                  <li>
+                    Developed scheduled billing jobs and Excel-driven WhatsApp notification
+                    campaigns integrated with the Mekari Qontak API.
+                  </li>
+                  <li>
+                    Designed and built web UIs across 4+ insurance applications, including
+                    customer landing pages, specialty insurance portals, and a retail partner
+                    product-to-coverage price-mapping interface.
+                  </li>
+                  <li>
+                    Implemented vehicle survey geotagging by combining the Google Maps/Geocoding
+                    API with interactive draggable map markers in Leaflet.js.
+                  </li>
+                  <li>
+                    Maintained and deployed applications across PHP 7.x–8.x environments,
+                    configured local and server setups (<code>php.ini</code>,
+                    <code>etc/hosts</code>, WampServer), developed SQL Server stored procedures,
+                    and ran unit tests.
+                  </li>
+                  <li>
+                    Worked directly with business users across all projects for requirement
+                    alignment, UAT support, bug fixes, and production releases.
+                  </li>
+                </ul>
+              </article>
+            </li>
+
+            <li
+              class="timeline-item"
+              data-reveal
+              data-skills="csharp dotnet restful-apis sql microsoft-sql-server stored-procedures html5 css3 javascript visual-studio unit-testing git postman"
+            >
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <article class="timeline-card spotlight-card">
+                <div class="timeline-top">
+                  <div>
+                    <h3 class="timeline-company">Asuransi Astra</h3>
+                    <p class="timeline-role">Application Developer Intern</p>
+                  </div>
+                  <div class="timeline-meta">
+                    <span class="meta-date">Mar 2024 – Feb 2025</span>
+                    <span class="meta-location">Jakarta, Indonesia</span>
+                  </div>
+                </div>
+                <ul class="bullet-list">
+                  <li>Built and tuned RESTful APIs using .NET Framework and C#.</li>
+                  <li>
+                    Wrote and modified SQL Server stored procedures to improve database query
+                    performance.
+                  </li>
+                  <li>
+                    Implemented unit tests to catch regressions and keep services dependable.
+                  </li>
+                  <li>Improved frontend UI components using HTML, CSS, and JavaScript.</li>
+                  <li>
+                    Worked with cross-functional teams during quality control, bug fixing, and
+                    deployment.
+                  </li>
+                </ul>
+              </article>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="work" class="section" aria-labelledby="work-heading">
+        <div class="container">
+          <div class="section-header" data-reveal>
+            <span class="section-index" aria-hidden="true">03</span>
+            <h2 id="work-heading" class="section-title">Selected Work</h2>
+          </div>
+
+          <p class="section-lead" data-reveal>
+            Production systems built in enterprise insurance environments. Internal project and
+            partner names are omitted for confidentiality. Select any card to inspect its
+            architecture.
+          </p>
+
+          <div class="work-controls" data-reveal>
+            <div class="filter-bar" role="group" aria-label="Filter projects by category">
+              <button
+                type="button"
+                class="filter-pill is-active"
+                data-filter="all"
+                aria-pressed="true"
+              >
+                All
+              </button>
+              <button
+                type="button"
+                class="filter-pill"
+                data-filter="automation"
+                aria-pressed="false"
+              >
+                Automation &amp; Backend
+              </button>
+              <button
+                type="button"
+                class="filter-pill"
+                data-filter="api-maps"
+                aria-pressed="false"
+              >
+                API &amp; Maps
+              </button>
+              <button
+                type="button"
+                class="filter-pill"
+                data-filter="frontend"
+                aria-pressed="false"
+              >
+                Frontend UI
+              </button>
+            </div>
+            <p class="sr-only" id="work-filter-status" role="status" aria-live="polite"></p>
+          </div>
+
+          <div class="skill-banner" id="work-skill-banner" hidden>
+            <span class="skill-banner-text" id="work-skill-banner-text"></span>
+            <button type="button" class="skill-banner-clear" data-clear-skill>
+              Clear filter
+            </button>
+          </div>
+
+          <div class="work-grid" id="work-grid">
+            <article
+              class="work-card spotlight-card"
+              data-reveal
+              data-case-id="renewal"
+              data-categories="automation"
+              data-skills="php sql microsoft-sql-server stored-procedures excel-data-processing automated-pdf-generation wampserver unit-testing git bitbucket vs-code jira teamwork"
+            >
+              <div class="work-card-head">
+                <span class="work-index" aria-hidden="true">01</span>
+                <span class="badge">Enterprise / Internal</span>
+              </div>
+              <h3 class="work-title">Bulk Policy Renewal &amp; Automated PDF Engine</h3>
+              <dl class="work-details">
+                <div>
+                  <dt>What was built</dt>
+                  <dd>
+                    Excel-upload pipelines that validate batch policy records, run automated
+                    renewals and in-force status updates, and generate formatted PDF renewal
+                    notices.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Impact &amp; mechanism</dt>
+                  <dd>
+                    Replaced manual record-by-record processing with validated bulk ingestion tied
+                    to SQL Server stored procedures and automatic PDF output.
+                  </dd>
+                </div>
+              </dl>
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>PHP</li>
+                <li>Microsoft SQL Server</li>
+                <li>Stored Procedures</li>
+                <li>Excel Processing</li>
+                <li>PDF Generation</li>
+              </ul>
+              <div class="work-card-foot">
+                <button
+                  type="button"
+                  class="work-card-action"
+                  data-case-id="renewal"
+                  aria-label="Inspect architecture for Bulk Policy Renewal and Automated PDF Engine"
+                >
+                  Inspect architecture
+                  <svg
+                    class="icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M5 12h14" />
+                    <path d="m12 5 7 7-7 7" />
+                  </svg>
+                </button>
+              </div>
+            </article>
+
+            <article
+              class="work-card spotlight-card"
+              data-reveal
+              data-case-id="scheduler"
+              data-categories="automation api-maps"
+              data-skills="php sql microsoft-sql-server stored-procedures restful-apis mekari-qontak excel-data-processing postman wampserver git bitbucket vs-code jira teamwork"
+            >
+              <div class="work-card-head">
+                <span class="work-index" aria-hidden="true">02</span>
+                <span class="badge">Enterprise / Internal</span>
+              </div>
+              <h3 class="work-title">Automated Billing &amp; Renewal Notification Scheduler</h3>
+              <dl class="work-details">
+                <div>
+                  <dt>What was built</dt>
+                  <dd>
+                    Scheduled background jobs for recurring billing reminders paired with an
+                    Excel-driven renewal outreach workflow for WhatsApp messaging.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Impact &amp; mechanism</dt>
+                  <dd>
+                    Dispatches scheduled billing alerts and batch renewal messages through the
+                    Mekari Qontak REST API without manual follow-ups.
+                  </dd>
+                </div>
+              </dl>
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>PHP</li>
+                <li>Task Scheduler</li>
+                <li>REST API</li>
+                <li>Mekari Qontak</li>
+                <li>SQL Server</li>
+              </ul>
+              <div class="work-card-foot">
+                <button
+                  type="button"
+                  class="work-card-action"
+                  data-case-id="scheduler"
+                  aria-label="Inspect architecture for Automated Billing and Renewal Notification Scheduler"
+                >
+                  Inspect architecture
+                  <svg
+                    class="icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M5 12h14" />
+                    <path d="m12 5 7 7-7 7" />
+                  </svg>
+                </button>
+              </div>
+            </article>
+
+            <article
+              class="work-card spotlight-card"
+              data-reveal
+              data-case-id="geotagging"
+              data-categories="api-maps frontend"
+              data-skills="php javascript html5 css3 leaflet google-maps restful-apis postman git bitbucket vs-code jira teamwork"
+            >
+              <div class="work-card-head">
+                <span class="work-index" aria-hidden="true">03</span>
+                <span class="badge">Enterprise / Internal</span>
+              </div>
+              <h3 class="work-title">Interactive Geotagging &amp; Vehicle Survey Mapping Module</h3>
+              <dl class="work-details">
+                <div>
+                  <dt>What was built</dt>
+                  <dd>
+                    A location-pinning workflow for field vehicle surveys that resolves text
+                    addresses and lets operators adjust coordinates on an interactive map.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Impact &amp; mechanism</dt>
+                  <dd>
+                    Converts street addresses into latitude and longitude via the Google
+                    Maps/Geocoding API and renders draggable Leaflet.js markers for exact
+                    placement.
+                  </dd>
+                </div>
+              </dl>
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>PHP</li>
+                <li>JavaScript</li>
+                <li>Google Maps/Geocoding API</li>
+                <li>Leaflet.js</li>
+              </ul>
+              <div class="work-card-foot">
+                <button
+                  type="button"
+                  class="work-card-action"
+                  data-case-id="geotagging"
+                  aria-label="Inspect architecture for Interactive Geotagging and Vehicle Survey Mapping Module"
+                >
+                  Inspect architecture
+                  <svg
+                    class="icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M5 12h14" />
+                    <path d="m12 5 7 7-7 7" />
+                  </svg>
+                </button>
+              </div>
+            </article>
+
+            <article
+              class="work-card spotlight-card"
+              data-reveal
+              data-case-id="portals"
+              data-categories="frontend"
+              data-skills="html5 css3 javascript php wampserver git bitbucket vs-code jira teamwork"
+            >
+              <div class="work-card-head">
+                <span class="work-index" aria-hidden="true">04</span>
+                <span class="badge">Enterprise / Internal</span>
+              </div>
+              <h3 class="work-title">
+                Multi-Product Insurance Portals &amp; Partner Price-Mapping UI
+              </h3>
+              <dl class="work-details">
+                <div>
+                  <dt>What was built</dt>
+                  <dd>
+                    Responsive web interfaces across multiple insurance verticals, covering
+                    product landing pages, specialty asset and pet insurance portals, and a
+                    partner coverage lookup UI.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Impact &amp; mechanism</dt>
+                  <dd>
+                    Works cleanly across desktop and mobile browsers, and maps retail product
+                    price ranges directly to eligible coverage plans.
+                  </dd>
+                </div>
+              </dl>
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>PHP</li>
+                <li>Responsive UI</li>
+              </ul>
+              <div class="work-card-foot">
+                <button
+                  type="button"
+                  class="work-card-action"
+                  data-case-id="portals"
+                  aria-label="Inspect architecture for Multi-Product Insurance Portals and Partner Price-Mapping UI"
+                >
+                  Inspect architecture
+                  <svg
+                    class="icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M5 12h14" />
+                    <path d="m12 5 7 7-7 7" />
+                  </svg>
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <p class="work-footnote" data-reveal>
+            Looking for public repositories? Browse personal experiments and open-source code on
+            <a
+              class="inline-link"
+              href="https://github.com/RandyYusuf"
+              target="_blank"
+              rel="noopener noreferrer"
+              >GitHub</a
+            >.
+          </p>
+        </div>
+      </section>
+
+      <section id="skills" class="section section-alt" aria-labelledby="skills-heading">
+        <div class="container">
+          <div class="section-header" data-reveal>
+            <span class="section-index" aria-hidden="true">04</span>
+            <h2 id="skills-heading" class="section-title">Skills</h2>
+          </div>
+
+          <p class="section-lead" data-reveal>
+            Select any skill to highlight matching projects and roles across the page.
+          </p>
+
+          <div class="skill-banner" id="skills-filter-banner" role="status" aria-live="polite" hidden>
+            <span class="skill-banner-text" id="skills-banner-text"></span>
+            <div class="skill-banner-actions">
+              <a class="inline-link skill-banner-jump" id="skills-banner-jump" href="#work"
+                >View matching work</a
+              >
+              <button type="button" class="skill-banner-clear" data-clear-skill>
+                Clear filter
+              </button>
+            </div>
+          </div>
+
+          <div class="skills-grid" data-reveal>
+            <div class="skill-group">
+              <h3 class="skill-group-title">Languages</h3>
+              <ul class="skill-chip-list">
+                <li>
+                  <button
+                    type="button"
+                    class="skill-chip"
+                    data-skill="php"
+                    data-skill-label="PHP (7.x–8.x)"
+                    aria-pressed="false"
+                  >
+                    PHP (7.x–8.x)
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    class="skill-chip"
+                    data-skill="csharp"
+                    data-skill-label="C#"
+                    aria-pressed="false"
+                  >
+                    C#
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    class="skill-chip"
+                    data-skill="javascript"
+                    data-skill-label="JavaScript"
+                    aria-pressed="false"
+                  >
+                    JavaScript
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    class="skill-chip"
+                    data-skill="sql"
+                    data-skill-label="SQL"
+                    aria-pressed="false"
+                  >
+                    SQL
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    class="skill-chip"
+                    data-skill="html5"
+                    data-skill-label="HTML5"
+                    aria-pressed="false"
+                  >
+                    HTML5
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    class="skill-chip"
+                    data-skill="css3"
+                    data-skill-label="CSS3"
+                    aria-pressed="false"
+                  >
+                    CSS3
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    class="skill-chip"
+                    data-skill="java"
+                    data-skill-label="Java"
+                    aria-pressed="false"
+                  >
+                    Java
+                  </button>
+                </li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <h3 class="skill-group-title">Frameworks &amp; APIs</h3>
+              <ul class="skill-chip-list">
+                <li>
+                  <button
+                    type="button"
+                    class="skill-chip"
+                    data-skill="dotnet"
+                    data-skill-label=".NET Framework"
+                    aria-pressed="false"
+                  >
+                    .NET Framework
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    class="skill-chip"
+                    data-skill="restful-apis"
+                    data-skill-label="RESTful APIs"
+                    aria-pressed="false"
+                  >
+                    RESTful APIs
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    class="skill-chip"
+                    data-skill="leaflet"
+                    data-skill-label="Leaflet.js"
+                    aria-pressed="false"
+                  >
+                    Leaflet.js
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    class="skill-chip"
+                    data-skill="google-maps"
+                    data-skill-label="Google Maps/Geocoding API"
+                    aria-pressed="false"
+                  >
+                    Google Maps/Geocoding API
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    class="skill-chip"
+                    data-skill="mekari-qontak"
+                    data-skill-label="Mekari Qontak"
+                    aria-pressed="false"
+                  >
+                    Mekari Qontak
+                  </button>
+                </li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <h3 class="skill-group-title">Database &amp; Automation</h3>
+              <ul class="skill-chip-list">
+                <li>
+                  <button
+                    type="button"
+                    class="skill-chip"
+                    data-skill="microsoft-sql-server"
+                    data-skill-label="Microsoft SQL Server"
+                    aria-pressed="false"
+                  >
+                    Microsoft SQL Server
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    class="skill-chip"
+                    data-skill="stored-procedures"
+                    data-skill-label="Stored Procedures"
+                    aria-pressed="false"
+                  >
+                    Stored Procedures
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    class="skill-chip"
+                    data-skill="excel-data-processing"
+                    data-skill-label="Excel Data Processing"
+                    aria-pressed="false"
+                  >
+                    Excel Data Processing
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    class="skill-chip"
+                    data-skill="automated-pdf-generation"
+                    data-skill-label="Automated PDF Generation"
+                    aria-pressed="false"
+                  >
+                    Automated PDF Generation
+                  </button>
+                </li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <h3 class="skill-group-title">Environment &amp; Tools</h3>
+              <ul class="skill-chip-list">
+                <li>
+                  <button
+                    type="button"
+                    class="skill-chip"
+                    data-skill="git"
+                    data-skill-label="Git"
+                    aria-pressed="false"
+                  >
+                    Git
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    class="skill-chip"
+                    data-skill="bitbucket"
+                    data-skill-label="Bitbucket"
+                    aria-pressed="false"
+                  >
+                    Bitbucket
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    class="skill-chip"
+                    data-skill="postman"
+                    data-skill-label="Postman"
+                    aria-pressed="false"
+                  >
+                    Postman
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    class="skill-chip"
+                    data-skill="wampserver"
+                    data-skill-label="WampServer (php.ini, etc/hosts)"
+                    aria-pressed="false"
+                  >
+                    WampServer (php.ini, etc/hosts)
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    class="skill-chip"
+                    data-skill="visual-studio"
+                    data-skill-label="Visual Studio"
+                    aria-pressed="false"
+                  >
+                    Visual Studio
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    class="skill-chip"
+                    data-skill="vs-code"
+                    data-skill-label="VS Code"
+                    aria-pressed="false"
+                  >
+                    VS Code
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    class="skill-chip"
+                    data-skill="unit-testing"
+                    data-skill-label="Unit Testing"
+                    aria-pressed="false"
+                  >
+                    Unit Testing
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    class="skill-chip"
+                    data-skill="jira"
+                    data-skill-label="Jira"
+                    aria-pressed="false"
+                  >
+                    Jira
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    class="skill-chip"
+                    data-skill="teamwork"
+                    data-skill-label="Teamwork"
+                    aria-pressed="false"
+                  >
+                    Teamwork
+                  </button>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="credentials-block" aria-labelledby="education-heading" data-reveal>
+            <h3 id="education-heading" class="sub-heading">Education &amp; Certifications</h3>
+            <div class="credentials-grid">
+              <article class="credential-card">
+                <span class="credential-label">Education</span>
+                <h4 class="credential-title">BINUS University</h4>
+                <p class="credential-sub">S.Kom. — Computer Science</p>
+                <p class="credential-meta">Sep 2021 – Dec 2025 · GPA 3.75/4.00</p>
+              </article>
+
+              <article class="credential-card">
+                <span class="credential-label">Certifications</span>
+                <ul class="cert-list">
+                  <li>
+                    <span class="cert-name">SQL (Intermediate)</span>
+                    <span class="cert-issuer">HackerRank</span>
+                  </li>
+                  <li>
+                    <span class="cert-name">JavaScript Algorithms and Data Structures</span>
+                    <span class="cert-issuer">freeCodeCamp</span>
+                  </li>
+                  <li>
+                    <span class="cert-name">Responsive Web Design</span>
+                    <span class="cert-issuer">freeCodeCamp</span>
+                  </li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section" aria-labelledby="contact-heading">
+        <div class="container">
+          <div class="section-header" data-reveal>
+            <span class="section-index" aria-hidden="true">05</span>
+            <h2 id="contact-heading" class="section-title">Contact</h2>
+          </div>
+
+          <div class="contact-grid" data-reveal>
+            <div class="contact-info">
+              <p class="contact-lead">
+                Have a question about my work or want to discuss a role or project? Send a
+                message using the form or reach out directly by email.
+              </p>
+
+              <div class="email-card">
+                <div>
+                  <span class="email-label">Email</span>
+                  <a class="email-value" href="mailto:randyyusuf45@gmail.com"
+                    >randyyusuf45@gmail.com</a
+                  >
+                </div>
+                <button
+                  type="button"
+                  class="btn btn-secondary btn-sm"
+                  id="copy-email-btn"
+                  data-email="randyyusuf45@gmail.com"
+                >
+                  <svg
+                    class="icon icon-copy"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+                    <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+                  </svg>
+                  <svg
+                    class="icon icon-check"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M20 6 9 17l-5-5" />
+                  </svg>
+                  <span class="copy-btn-text">Copy</span>
+                </button>
+              </div>
+              <p class="copy-status" id="copy-status" aria-hidden="true"></p>
+
+              <ul class="contact-links">
+                <li>
+                  <a
+                    class="inline-link"
+                    href="https://github.com/RandyYusuf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >github.com/RandyYusuf</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="inline-link"
+                    href="https://www.linkedin.com/in/muhammad-yusuf-arandy/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >linkedin.com/in/muhammad-yusuf-arandy</a
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <form
+              class="contact-form"
+              id="contact-form"
+              action="https://formsubmit.co/e00d6629c1502dbae19d6b32f9ec330f"
+              method="POST"
+            >
+              <div
+                class="form-error-summary"
+                id="form-error-summary"
+                role="alert"
+                tabindex="-1"
+                hidden
+              >
+                <p class="form-error-title">Please fix the following fields:</p>
+                <ul id="form-error-list"></ul>
+              </div>
+
+              <div class="form-field">
+                <label for="name"
+                  >Name <span class="required-mark" aria-hidden="true">*</span></label
+                >
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  autocomplete="name"
+                  placeholder="Your name"
+                  required
+                  aria-describedby="name-error"
+                />
+                <span class="field-error" id="name-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="email"
+                  >Email <span class="required-mark" aria-hidden="true">*</span></label
+                >
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  autocomplete="email"
+                  placeholder="you@example.com"
+                  required
+                  aria-describedby="email-error"
+                />
+                <span class="field-error" id="email-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="number">Phone <span class="optional-mark">(optional)</span></label>
+                <input
+                  type="tel"
+                  id="number"
+                  name="number"
+                  autocomplete="tel"
+                  placeholder="+62 812 3456 7890"
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="message"
+                  >Message <span class="required-mark" aria-hidden="true">*</span></label
+                >
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  placeholder="Tell me about your project or question..."
+                  required
+                  aria-describedby="message-error"
+                ></textarea>
+                <span class="field-error" id="message-error" aria-live="polite"></span>
+              </div>
+
+              <input type="hidden" name="_subject" value="New email from your website" />
+
+              <button type="submit" class="btn btn-primary form-submit">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-copy">&copy; 2026 Muhammad Yusuf Arandy. All Rights Reserved.</p>
+
+        <div class="footer-actions">
           <a
+            class="footer-link"
+            href="https://github.com/RandyYusuf"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub</a
+          >
+          <a
+            class="footer-link"
             href="https://www.linkedin.com/in/muhammad-yusuf-arandy/"
             target="_blank"
+            rel="noopener noreferrer"
+            >LinkedIn</a
           >
-            <img
-              src="./assets/linkedin-hero.svg"
-              alt="linkedin-hero"
-              class="web-img" />
-            <img src="./assets/linkedin-footer.svg" alt="" class="mobile-img"
-          /></a>
-        </div>
-      </div>
-    </section>
-    <section id="bg">
-      <section id="about-me">
-        <h1 class="highlight">ABOUT ME</h1>
-        <div class="desc">
-          <p>
-            I am a computer science student at BINUS University, starting to
-            look for roles in the field of IT.
-          </p>
-          <br />
-          <p>
-            My passion lies in application development, as I thoroughly enjoy
-            the process of designing and transforming those designs into
-            functional websites and mobile applications. I also have a strong
-            interest in backend development, where I focus on building APIs and
-            ensuring seamless communication between different system components.
-          </p>
-          <br />
-          <p>
-            I find great satisfaction in courses like Program Design Methods,
-            where I learn to create detailed diagrams before diving into coding,
-            and Human-Computer Interaction, where I use tools like Figma to
-            design and then implement these designs through coding.
-            Additionally, I enjoy studying Framework Layer Architecture, as it
-            helps me understand and implement the MVC (Model-View-Controller)
-            pattern effectively.
-          </p>
-          <br />
-          <p>
-            This combination of skills and interests drives my enthusiasm for a
-            career in IT, where I hope to make meaningful contributions and
-            continually explore the ever-evolving world of technology.
-          </p>
-        </div>
-        <img src="./assets/separatorBlack.svg" alt="separator" />
-        <div class="ability">
-          <div class="ability-firstline">
-            <div class="analyzing">
-              <img src="./assets/Analyzing.svg" alt="analyzing" />
-              <p>
-                I have the ability to analyze development needs, ensuring
-                projects are well-planned and meet their objectives effectively.
-                My expertise in development analysis allows for efficient
-                project execution and optimization.
-              </p>
-            </div>
-
-            <div class="design">
-              <img src="./assets/Design.svg" alt="design" />
-              <p>
-                I can design the site based on your needs and suggestions. I'm
-                also skilled at designing websites from scratch and will
-                collaborate with you throughout the process to ensure your
-                vision is realized.
-              </p>
-            </div>
-          </div>
-          <br />
-          <div class="ability-secondline">
-            <div class="development">
-              <img src="./assets/Development.svg" alt="development" />
-              <p>
-                I can turn a design into fully functional websites. My expertise
-                lies in the development of websites, where I bring design
-                concepts to life, ensuring seamless user experiences and optimal
-                functionality.
-              </p>
-            </div>
-          </div>
-        </div>
-        <img src="./assets/separatorBlack.svg" alt="separator" />
-      </section>
-      <br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
-      <section id="skills">
-        <h1 class="highlight">SKILLS</h1>
-        <div class="skill-wrap">
-          <div class="using-now">
-            <h1 class="skill-title">USING NOW:</h1>
-
-            <img src="./assets/HTML.svg" alt="html" />
-            <img src="./assets/CSS.svg" alt="css" />
-            <img src="./assets/JS.svg" alt="js" />
-            <img src="./assets/FIGMA.svg" alt="figma" />
-            <img src="./assets/GITHUB.svg" alt="github" />
-            <img src="./assets/MySQL.svg" alt="MySQL" />
-          </div>
-          <div class="learning">
-            <h1 class="skill-title">LEARNING:</h1>
-
-            <img src="./assets/REACT.svg" alt="react" />
-            <img src="./assets/BOOTSTRAP.svg" alt="bootstrap" />
-            <img src="./assets/TYPESCRIPT.svg" alt="typescript" />
-            <img src="./assets/REACT-NATIVE.svg" alt="react-native" />
-          </div>
-          <div class="other-skills">
-            <h1 class="skill-title">OTHER SKILLS:</h1>
-
-            <img src="./assets/C.svg" alt="c" />
-            <img src="./assets/C-SHARP.svg" alt="c-sharp" />
-            <img src="./assets/JAVA.svg" alt="java" />
-          </div>
-        </div>
-      </section>
-    </section>
-    <section id="portofolio">
-      <h1 class="highlight-porto">PORTOFOLIO</h1>
-      <div class="project-wrap">
-        <div class="project-rect">
-          <a
-            href="https://gitfront.io/r/randyyusuf/RaPXkP55ZBGH/Chocs/"
-            target="_blank"
-          >
-            <img src="./assets/project1.svg" alt="" id="project1" />
-            <p>Chocs</p>
+          <a class="footer-link back-to-top" href="#top">
+            Back to top
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="m18 15-6-6-6 6" />
+            </svg>
           </a>
         </div>
-        <div class="project-rect">
-          <a
-            href="https://gitfront.io/r/randyyusuf/bMuqKcncoFSd/Daur.In/"
-            target="_blank"
+      </div>
+    </footer>
+
+    <!-- Accessible Case-Study Architecture Modal -->
+    <div
+      class="modal-backdrop"
+      id="case-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      hidden
+    >
+      <div class="modal-panel" id="modal-panel">
+        <div class="modal-header">
+          <div class="modal-header-meta">
+            <span class="work-index" id="modal-index" aria-hidden="true">01</span>
+            <span class="badge">Enterprise / Internal</span>
+          </div>
+          <button
+            type="button"
+            class="icon-btn modal-close"
+            id="modal-close"
+            aria-label="Close case study dialog"
           >
-            <img src="./assets/project2.svg" alt="project2" id="project2" />
-            <p>Daur.In</p>
-          </a>
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
         </div>
-        <div class="project-rect">
-          <a href="https://chillify.id" target="_blank">
-            <img src="./assets/chillify.svg" alt="" id="project2" />
-            <p>Chillify</p>
-          </a>
+
+        <div class="modal-body" tabindex="0">
+          <h3 class="modal-title" id="modal-title"></h3>
+
+          <div class="modal-diagram-wrap">
+            <span class="modal-section-label">System Flow (Anonymized)</span>
+            <ol class="arch-flow" id="modal-flow" aria-label="System architecture flow"></ol>
+          </div>
+
+          <div class="modal-grid">
+            <section class="modal-block">
+              <h4 class="modal-section-label">Context &amp; Challenge</h4>
+              <p class="modal-text" id="modal-context"></p>
+            </section>
+
+            <section class="modal-block">
+              <h4 class="modal-section-label">Engineering Approach</h4>
+              <p class="modal-text" id="modal-approach"></p>
+            </section>
+          </div>
+
+          <section class="modal-block">
+            <h4 class="modal-section-label">Key Responsibilities</h4>
+            <ul class="bullet-list" id="modal-responsibilities"></ul>
+          </section>
+
+          <section class="modal-block">
+            <h4 class="modal-section-label">Tech Stack</h4>
+            <ul class="tag-list" id="modal-stack"></ul>
+          </section>
         </div>
-        <div class="project-rect">Coming Soon!</div>
-        <div class="project-rect">Coming Soon!</div>
-        <div class="project-rect">Coming Soon!</div>
       </div>
-      <p class="footer-porto">And many more to come!</p>
-    </section>
-    <section id="contact">
-      <h1 class="highlight">CONTACT</h1>
-      <p>
-        If you're interested in collaborating or have any questions about my
-        work, please don't hesitate to get in touch with me.
-      </p>
-      <form
-        action="https://formsubmit.co/e00d6629c1502dbae19d6b32f9ec330f"
-        method="POST"
-      >
-        <input
-          type="text"
-          id="name"
-          name="name"
-          placeholder="ENTER YOUR NAME*"
-          class="input"
-          required
-        />
-        <input
-          type="email"
-          id="email"
-          name="email"
-          placeholder="ENTER EMAIL*"
-          class="input"
-          required
-        />
-        <input
-          type="text"
-          id="number"
-          name="number"
-          placeholder="PHONE NUMBER"
-          oninput="formatPhoneNumber(this)"
-          class="input"
-        />
-        <textarea
-          class="textarea"
-          name="message"
-          id="message"
-          cols="30"
-          rows="10"
-          placeholder="YOUR MESSAGE*"
-          required
-        ></textarea>
-        <input
-          type="hidden"
-          name="_subject"
-          value="New email from your website"
-        />
-        <button class="submit" type="submit">SUBMIT</button>
-      </form>
-    </section>
-    <section id="footer">
-      <a href="#hero">
-        <img src="./assets/back-to-top.svg" alt="back-to-top"
-      /></a>
-      <div class="contact-footer">
-        <a href="https://www.instagram.com/randy_yusuf_/" target="_blank">
-          <img src="./assets/insta-footer.svg" alt="insta-footer"
-        /></a>
-        <a href="https://github.com/RandyYusuf" target="_blank"
-          ><img src="./assets/github-footer.svg" alt="github-hero"
-        /></a>
-        <a
-          href="https://www.linkedin.com/in/muhammad-yusuf-arandy/"
-          target="_blank"
-        >
-          <img src="./assets/linkedin-footer.svg" alt="linkedin-footer"
-        /></a>
-      </div>
-      <p><strong>@2023 Muhammad Yusuf Arandy </strong>All Right Reserved.</p>
-    </section>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>
-      function formatPhoneNumber(input) {
-        let phoneNumber = input.value.replace(/\D/g, "");
-        if (phoneNumber.length === 11) {
-          phoneNumber =
-            "+62 " +
-            phoneNumber.substring(1, 5) +
-            " " +
-            phoneNumber.substring(5, 9) +
-            " " +
-            phoneNumber.substring(9, 13);
-        }
-        input.value = phoneNumber;
-      }
-    </script>
+    </div>
+
+    <!-- Floating Toast Notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="./script.js" defer></script>
   </body>
 </html>
